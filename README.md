@@ -59,7 +59,7 @@ Software for coordinating volunteer service in Egypt.
 
 ## GitHub statistics
 
-The language breakdown counts public, non-fork repositories by their primary language. GitHub Actions refreshes the statistics every six hours.
+The language breakdown counts public, non-fork repositories by their primary language, excluding this profile repository. GitHub Actions refreshes the statistics every six hours.
 
 ![Public repositories grouped by their primary language](assets/public-repo-languages.svg)
 

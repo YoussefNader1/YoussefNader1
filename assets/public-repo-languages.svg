@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="409" viewBox="0 0 760 409" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="373" viewBox="0 0 760 373" role="img" aria-labelledby="title description">
   <title id="title">Public repository languages</title>
-  <desc id="description">Public, non-fork repositories. C#: 4, Python: 4, Jupyter Notebook: 2, C++: 1, HTML: 1, JavaScript: 1, ShaderLab: 1</desc>
+  <desc id="description">Public, non-fork repositories excluding this profile. C#: 4, Python: 4, Jupyter Notebook: 2, C++: 1, HTML: 1, ShaderLab: 1</desc>
   <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#202b46"/><stop offset="1" stop-color="#101927"/></linearGradient></defs>
   <g font-family="system-ui, sans-serif">
-    <rect x="1" y="1" width="758" height="407" rx="22" fill="url(#background)" stroke="#33445d"/>
+    <rect x="1" y="1" width="758" height="371" rx="22" fill="url(#background)" stroke="#33445d"/>
     <rect x="29" y="26" width="6" height="53" rx="3" fill="#b8a7ff"/>
     <text x="50" y="53" font-size="31" fill="#f7faff" font-weight="700" text-anchor="start">Public repository languages</text>
     <text x="50" y="77" font-size="16" fill="#b9c8dc" font-weight="400" text-anchor="start">Repository count by primary language</text>
-    <text x="727" y="53" font-size="31" fill="#b8a7ff" font-weight="700" text-anchor="end">14</text>
+    <text x="727" y="53" font-size="31" fill="#b8a7ff" font-weight="700" text-anchor="end">13</text>
     <text x="727" y="77" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="end">repositories</text>
     <text x="30" y="121" font-size="17" fill="#f7faff" font-weight="600" text-anchor="start">C#</text>
     <rect x="235" y="107" width="430" height="14" rx="7" fill="#1a273a"/>
@@ -29,15 +29,11 @@
     <rect x="235" y="251" width="430" height="14" rx="7" fill="#1a273a"/>
     <rect x="235" y="251" width="107.5" height="14" rx="7" fill="#84c3ff"/>
     <text x="727" y="265" font-size="18" fill="#84c3ff" font-weight="700" text-anchor="end">1</text>
-    <text x="30" y="301" font-size="17" fill="#f7faff" font-weight="600" text-anchor="start">JavaScript</text>
+    <text x="30" y="301" font-size="17" fill="#f7faff" font-weight="600" text-anchor="start">ShaderLab</text>
     <rect x="235" y="287" width="430" height="14" rx="7" fill="#1a273a"/>
     <rect x="235" y="287" width="107.5" height="14" rx="7" fill="#84c3ff"/>
     <text x="727" y="301" font-size="18" fill="#84c3ff" font-weight="700" text-anchor="end">1</text>
-    <text x="30" y="337" font-size="17" fill="#f7faff" font-weight="600" text-anchor="start">ShaderLab</text>
-    <rect x="235" y="323" width="430" height="14" rx="7" fill="#1a273a"/>
-    <rect x="235" y="323" width="107.5" height="14" rx="7" fill="#84c3ff"/>
-    <text x="727" y="337" font-size="18" fill="#84c3ff" font-weight="700" text-anchor="end">1</text>
-    <path d="M29 362H731" stroke="#33445d"/>
-    <text x="30" y="388" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="start">Source: GitHub REST API · public repositories with a primary language</text>
+    <path d="M29 326H731" stroke="#33445d"/>
+    <text x="30" y="352" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="start">Source: GitHub REST API · excludes forks and this profile repository</text>
   </g>
 </svg>

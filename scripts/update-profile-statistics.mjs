@@ -39,7 +39,7 @@ async function getLanguages() {
     }
 
     for (const repository of repositories) {
-      if (!repository.private && !repository.fork && repository.language) {
+      if (!repository.private && !repository.fork && repository.name !== username && repository.language) {
         const name = repository.language;
         counts.set(name, (counts.get(name) ?? 0) + 1);
       }
@@ -238,11 +238,11 @@ function languageChart(languages) {
 
   content.push(
     line(29, height - 47, 731),
-    text(30, height - 21, 'Source: GitHub REST API · public repositories with a primary language', 15, colors.muted),
+    text(30, height - 21, 'Source: GitHub REST API · excludes forks and this profile repository', 15, colors.muted),
   );
 
   return card(height, 'Public repository languages', 'Repository count by primary language',
-    'Public, non-fork repositories. ' + visible.map(([name, count]) => name + ': ' + count).join(', '),
+    'Public, non-fork repositories excluding this profile. ' + visible.map(([name, count]) => name + ': ' + count).join(', '),
     colors.purple, content);
 }
 
