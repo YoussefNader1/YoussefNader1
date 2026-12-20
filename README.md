@@ -26,6 +26,10 @@ I build C# and .NET systems for business operations, with experience delivering 
 - **Reliability and testing.** HIGH Collect supports completing bilingual forms offline. HIGH uses xUnit for backend tests and Vitest and Testing Library for web tests.
 - **End-to-end delivery.** I build React and TypeScript workflows backed by .NET services, including employee and manager views in CGenius and English and Arabic volunteer workflows in HIGH.
 
+[![Planned Universal POS flow. A register saves the sale locally in SQLite, then synchronizes it to the back office when the connection returns.](assets/universal-pos-offline-flow.svg)](assets/universal-pos-offline-flow.svg?raw=true)
+
+*Click the diagram to replay the animation.*
+
 ## Languages
 
 <p align="center">
