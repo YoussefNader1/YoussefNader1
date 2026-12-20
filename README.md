@@ -32,8 +32,8 @@ The GitHub repositories below require access. Egypt Capital Tours has a public w
 
 An internal business platform for people and project operations at CG Consultancy Group.
 
-- **CGenius.Services** — Modular ASP.NET Core backend for payroll, attendance, timesheets, and project management. [Repository](https://github.com/CG-ConsultancyGroup/CGenius.Services)
-- **CGenius.Web** — React and PrimeReact application for employees and managers. [Repository](https://github.com/CG-ConsultancyGroup/CGenius.Web)
+- **CGenius.Services** — Modular ASP.NET Core backend for payroll, attendance, timesheets, and project management.
+- **CGenius.Web** — React and PrimeReact application for employees and managers.
 
 ### HIGH · Hands in God's Hand
 
