@@ -1,10 +1,23 @@
-# Youssef Nader | Software Engineer
+<h1 align="center">Hi, I'm Youssef Nader 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=26&amp;duration=3300&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=55&amp;lines=Software+Engineer;C%23+%2F+.NET+%2F+React;Scalable+and+maintainable+systems" alt="Animated introduction: Software Engineer, C# and .NET, React, scalable and maintainable systems" />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Animated developer at a computer" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/youssef-nader-958350215/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:youssefnadermichel@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://www.facebook.com/profile.php?id=100008329906416"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
+  <a href="https://wakatime.com/@ebf9f4c2-244a-48fe-a82e-973f7d42b400"><img src="https://img.shields.io/badge/WakaTime-000000?style=for-the-badge&amp;logo=wakatime&amp;logoColor=white" alt="WakaTime" /></a>
+</p>
 
 ## Profile summary
 
 I build C# and .NET systems for business operations, with experience delivering the React and TypeScript interfaces that use them. I focus on modeling complex workflows, defining clear module boundaries, and designing for growth in users, data, and operational workload.
-
-[LinkedIn](https://www.linkedin.com/in/youssef-nader-958350215/) · [Email](mailto:youssefnadermichel@gmail.com) · [Facebook](https://www.facebook.com/profile.php?id=100008329906416) · [WakaTime](https://wakatime.com/@ebf9f4c2-244a-48fe-a82e-973f7d42b400)
 
 ## Software engineering
 
@@ -15,10 +28,18 @@ I build C# and .NET systems for business operations, with experience delivering 
 
 ## Languages
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,ts,js,py,cpp&amp;theme=dark" alt="Language icons for C#, TypeScript, JavaScript, Python, and C++" />
+</p>
+
 - **C# and TypeScript** for backend services and web applications.
 - **JavaScript** for web and mobile projects, **Python** for machine learning, and **C++** for earlier projects.
 
 ## Tools and frameworks
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,react,vite,electron,postgres,mysql,sqlite,docker,githubactions,git&amp;theme=dark&amp;perline=5" alt="Tool icons for .NET, React, Vite, Electron, PostgreSQL, MySQL, SQLite, Docker, GitHub Actions, and Git" />
+</p>
 
 - **Backend and data** — ASP.NET Core, ABP, Entity Framework Core, PostgreSQL, MySQL, and SQLite.
 - **Web, mobile, and desktop** — React, PrimeReact, React Native, Expo, and Electron.
@@ -57,13 +78,13 @@ Software for coordinating volunteer service in Egypt.
 
 [Browse all public repositories](https://github.com/YoussefNader1?tab=repositories)
 
-## GitHub statistics
+## 📊 GitHub statistics
 
 The language breakdown counts public, non-fork repositories by their primary language, excluding this profile repository. GitHub Actions refreshes the statistics every six hours.
 
 ![Public repositories grouped by their primary language](assets/public-repo-languages.svg)
 
-## Coding activity (last 7 days)
+## ⏱️ Coding activity (last 7 days)
 
 This card shows tracked coding time from my public WakaTime profile.
 
@@ -71,7 +92,7 @@ This card shows tracked coding time from my public WakaTime profile.
 
 [View my WakaTime profile](https://wakatime.com/@YoussefNader1)
 
-## Contributions
+## 📈 Contributions
 
 This chart shows the last 12 calendar months of contributions visible on my GitHub profile.
 
