@@ -69,6 +69,6 @@
     <text x="697" y="301" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="middle">Dec</text>
     <path d="M29 319H731" stroke="#33445d"/>
     <text x="30" y="344" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="start">Current month is partial</text>
-    <text x="730" y="344" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="end">Jan 1, 2026 – Dec 22, 2026 UTC</text>
+    <text x="730" y="344" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="end">Jan 1, 2026 – Dec 23, 2026 UTC</text>
   </g>
 </svg>
