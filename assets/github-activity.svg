@@ -68,6 +68,6 @@
     <text x="697" y="301" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="middle">Jan</text>
     <path d="M29 319H731" stroke="#33445d"/>
     <text x="30" y="344" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="start">Current month is partial</text>
-    <text x="730" y="344" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="end">Feb 1, 2026 – Jan 1, 2027 UTC</text>
+    <text x="730" y="344" font-size="15" fill="#b9c8dc" font-weight="400" text-anchor="end">Feb 1, 2026 – Jan 2, 2027 UTC</text>
   </g>
 </svg>
